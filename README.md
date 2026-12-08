@@ -58,7 +58,7 @@ Each card teaches one meaning. A word with several meanings therefore has severa
 - Front: the headword and one randomly selected example from the card.
 - Back: one English definition, up to three examples, and available grammar, usage, and collocation labels.
 - Pronunciation: British and American IPA and audio. Blue speaker buttons indicate British audio; rose buttons indicate American audio. Included recordings work offline.
-- Translations: enable Simplified Chinese, Japanese, or both. Tap a translation bar to reveal or hide it, or use the translation icon / `L` to toggle all translations. An `AI` badge marks AI-generated or AI-revised translations.
+- Translations: enable Simplified Chinese, Japanese, or both. Tap a translation bar to reveal or hide it, or use the translation icon / shortcut key (default `L`) to toggle all translations. An `AI` badge marks AI-generated or AI-revised translations.
 - Example TTS: optional online speech for examples without recordings, identified by an `AI` badge on the speaker button.
 - Quick lookup: click the Oxford logo to look up the word online.
 - Appearance: responsive grouped-card layouts in light and dark themes, with bundled subsetted WOFF2 fonts for English, IPA, Chinese, and Japanese.
@@ -85,9 +85,9 @@ Both versions contain the same cards, examples, translations, and subdecks. They
 
 ## User settings
 
-On desktop Anki, open Browse → select a card from this deck → Cards… → Back Template. Find `USER SETTINGS` near the beginning of the `<script>` section, edit the desired `true` / `false` values, then save and close.
+On desktop Anki, open Browse → select a card from this deck → Cards… → Back Template. Find `USER SETTINGS` near the beginning of the `<script>` section, edit the desired values, then save and close.
 
-These switches apply to all cards using the `eggrolls-OALD` note type.
+These settings apply to all cards using the `eggrolls-OALD` note type.
 
 | Setting | Default | Behavior |
 | --- | --- | --- |
@@ -97,7 +97,8 @@ These switches apply to all cards using the `eggrolls-OALD` note type.
 | `forceHeadwordAutoplay` | `true` | `true`: play the first available enabled word recording on the back, British first. `false`: disable the template's autoplay. |
 | `showChinese` | `false` | `true`: enable Chinese definition and example translations. `false`: hide them. |
 | `showJapanese` | `false` | `true`: enable Japanese definition and example translations. `false`: hide them. |
-| `showTranslationsInitially` | `false` | `true`: show enabled translations immediately. `false`: hide them until you tap a bar, click the translation icon, or press `L`. |
+| `showTranslationsInitially` | `false` | `true`: show enabled translations immediately. `false`: hide them until you tap a bar, click the translation icon, or press the configured shortcut key. |
+| `translationShortcut` | `'L'` | Single key to toggle all enabled translations (e.g. `'L'`). `false`: disable the keyboard shortcut. Avoid Anki's built-in keys. |
 
 Enable at least one language to display translation bars and the translation icon. For both languages, set both language switches to `true`. TTS requires an internet connection and follows the enabled accent settings.
 
