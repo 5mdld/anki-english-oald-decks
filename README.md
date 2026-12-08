@@ -20,7 +20,7 @@ Headword counts overlap: a word can have core meanings and additional meanings i
 
 - CEFR levels come from the Oxford Advanced Learner’s Dictionary (OALD).
 - Word-frequency rankings come from the Corpus of Contemporary American English (COCA).
-- Only individual text items explicitly labeled `[AI]` are AI-generated. These include some Japanese definitions and some Japanese or Chinese example translations. All unmarked definitions and translations come from OALD.
+- Only individual text items marked with an `AI` badge are AI-generated or AI-revised. These include some Japanese definitions and some Japanese or Chinese example translations. All unmarked definitions and translations come from OALD.
 - Only audio with an `AI` badge on its speaker icon is AI-generated; all other audio comes from OALD.
 
 All other dictionary data comes from OALD.
@@ -51,17 +51,17 @@ Each card teaches one meaning. A word with several meanings therefore has severa
 
 ## Card features
 
-![Card fronts, backs, and translations in light and dark themes, including hidden translations and optional example TTS](https://pub-90b0b2afa26447b8b824c3d05d8e274f.r2.dev/uPic/20261020eNTkHo.png)
+![Card fronts, backs, and translations in light and dark themes, including hidden translations and optional example TTS](https://pub-90b0b2afa26447b8b824c3d05d8e274f.r2.dev/uPic/20261208a2gnPz.png)
 
 *Some previews have translations and TTS enabled; both are off by default.*
 
 - Front: the headword and one randomly selected example from the card.
 - Back: one English definition, up to three examples, and available grammar, usage, and collocation labels.
 - Pronunciation: British and American IPA and audio. Blue speaker buttons indicate British audio; rose buttons indicate American audio. Included recordings work offline.
-- Translations: enable Simplified Chinese, Japanese, or both. Tap a translation bar to reveal or hide it, or use the translation icon / `L` to toggle all translations. `[AI]` marks AI-generated translations.
+- Translations: enable Simplified Chinese, Japanese, or both. Tap a translation bar to reveal or hide it, or use the translation icon / `L` to toggle all translations. An `AI` badge marks AI-generated or AI-revised translations.
 - Example TTS: optional online speech for examples without recordings, identified by an `AI` badge on the speaker button.
 - Quick lookup: click the Oxford logo to look up the word online.
-- Appearance: responsive light and dark layouts, with bundled English, IPA, Chinese, and Japanese fonts.
+- Appearance: responsive grouped-card layouts in light and dark themes, with bundled subsetted WOFF2 fonts for English, IPA, Chinese, and Japanese.
 
 ## Download and import
 
@@ -70,7 +70,7 @@ Choose one file from [GitHub Releases](https://github.com/5mdld/anki-english-oal
 | File | Approximate size | Audio |
 | --- | --- | --- |
 | `eggrolls-oald-20k.apkg` | ~1 GB | Word audio and included example recordings |
-| `eggrolls-oald-20k-no-example-audio.apkg` | ~300 MB | Word audio; optional online TTS for examples |
+| `eggrolls-oald-20k-no-example-audio.apkg` | ~250 MB | Word audio; optional online TTS for examples |
 
 Sizes may vary by release.
 
@@ -80,6 +80,8 @@ Both versions contain the same cards, examples, translations, and subdecks. They
 2. Enable Import any deck presets if offered, to use the included review settings.
 3. Select `eggrolls-OALD-20k` or one of its subdecks and start reviewing.
 4. To study on another device, sync your collection and media after importing or changing the settings below.
+
+**Upgrading from an earlier release:** allow Anki to update existing notes and card templates, then re-check your `USER SETTINGS` below. Because Anki does not automatically delete removed cards on import, you can check the latest `OALD::v...` version tag on any updated card in the Browser, search `deck:eggrolls-OALD-20k -tag:OALD::vYY.MM.DD` (replacing `vYY.MM.DD` with that version tag), and delete any obsolete cards from older releases.
 
 ## User settings
 
