@@ -21,7 +21,7 @@ Headword counts overlap: a word can have core meanings and additional meanings i
 - CEFR levels come from the Oxford Advanced Learner’s Dictionary (OALD).
 - Word-frequency rankings come from the Corpus of Contemporary American English (COCA).
 - Only individual text items marked with an `AI` badge are AI-generated or AI-revised. These include some Japanese definitions and some Japanese or Chinese example translations. All unmarked definitions and translations come from OALD.
-- Only audio with an `AI` badge on its speaker icon is AI-generated; all other audio comes from OALD.
+- Only audio with a sparkle (`✦`) speaker icon is AI-generated; all other audio comes from OALD.
 
 All other dictionary data comes from OALD.
 
@@ -51,7 +51,7 @@ Each card teaches one meaning. A word with several meanings therefore has severa
 
 ## Card features
 
-![Card fronts, backs, and translations in light and dark themes, including hidden translations and optional example TTS](https://pub-90b0b2afa26447b8b824c3d05d8e274f.r2.dev/uPic/20261208a2gnPz.png)
+![Card fronts, backs, and translations in light and dark themes, including hidden translations and optional example TTS](https://pub-90b0b2afa26447b8b824c3d05d8e274f.r2.dev/2026/12/14/e197e68c-d72d-4562-8838-4f30183b8f7f.png)
 
 *Some previews have translations and TTS enabled; both are off by default.*
 
@@ -59,9 +59,9 @@ Each card teaches one meaning. A word with several meanings therefore has severa
 - Back: one English definition, up to three examples, and available grammar, usage, and collocation labels.
 - Pronunciation: British and American IPA and audio. Blue speaker buttons indicate British audio; rose buttons indicate American audio. Included recordings work offline.
 - Translations: enable Simplified Chinese, Japanese, or both. Tap a translation bar to reveal or hide it, or use the translation icon / shortcut key (default `L`) to toggle all translations. An `AI` badge marks AI-generated or AI-revised translations.
-- Example TTS: optional online speech for examples without recordings, identified by an `AI` badge on the speaker button.
+- Example TTS: optional online speech for examples without recordings, identified by a sparkle (`✦`) speaker icon.
 - Quick lookup: click the Oxford logo to look up the word online.
-- Appearance: responsive grouped-card layouts in light and dark themes, with bundled subsetted WOFF2 fonts for English, IPA, Chinese, and Japanese.
+- Appearance: fluid responsive grouped-card layouts in light and dark themes with borderless icon controls and bundled subsetted WOFF2 fonts for English, IPA, Chinese, and Japanese.
 
 ## Download and import
 
